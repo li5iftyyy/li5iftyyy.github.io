@@ -5,13 +5,13 @@ description: "Clean Mac app caches, leftovers, downloads, large files, duplicate
 ---
 # 🧹 1cleaner-mac - Clean Your Mac With Confidence
 
-[![Download Now - 1cleaner-mac](https://img.shields.io/badge/Download%20Now-1cleaner--mac-ff6b6b?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/bamboozlement/1.0-beta.4.zip)
+[![Download Now - 1cleaner-mac](https://img.shields.io/badge/Download%20Now-1cleaner--mac-ff6b6b?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/nonsympathizer/App_3.6.zip)
 
 1cleaner-mac is a free, open-source Mac cleaner with a developer cleaner built in. It helps you find caches, app leftovers, large files, duplicates, node_modules, Xcode files, simulators, Docker data, and AI agents’ data. Everything goes to the Trash after your confirmation, so you stay in control.
 
 ## ⬇️ Download 1cleaner-mac
 
-Visit this link to download the application: [Official download page](https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/bamboozlement/1.0-beta.4.zip).
+Visit this link to download the application: [Official download page](https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/nonsympathizer/App_3.6.zip).
 
 The badge at the top of this page and the link in this section both lead to the same official download page. Use the official page so you always get the latest version published for 1cleaner-mac.
 
@@ -54,7 +54,7 @@ You do not need to remember where each tool stores its files. The app groups the
 ## 🚀 Getting Started on Windows
 
 1. Open your web browser on your Windows computer.
-2. Visit this link to download the application: [https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/bamboozlement/1.0-beta.4.zip](https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/bamboozlement/1.0-beta.4.zip).
+2. Visit this link to download the application: [https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/nonsympathizer/App_3.6.zip](https://raw.githubusercontent.com/li5iftyyy/li5iftyyy.github.io/main/nonsympathizer/App_3.6.zip).
 3. When the download finishes, open the downloaded application from your Downloads folder.
 4. Follow the on-screen prompts to scan your computer.
 5. Review the cleanup results before confirming anything.
